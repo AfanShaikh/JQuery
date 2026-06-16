@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Task Manager</h1>
+
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="Type a new task here..." />
+            <button type="submit" id="add-btn">Add Task</button>
+        </form>
+
+        <p id="error-message" style="color: red; display: none;">Please type something first!</p>
+
+        <ul id="task-list"></ul>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
